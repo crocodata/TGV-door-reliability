@@ -1,0 +1,4 @@
+composant,pannes,pieces,beta_regression,eta_regression,beta_vraisemblance,eta_vraisemblance,beta_simulation,eta_simulation
+moteur,62,590,2.88,51067,2.32,64833,2.8,65000
+capteur_fdc,36,528,1.14,261596,1.31,192683,1.1,260000
+verrou,3,483,3.22,120599,3.04,152256,3.5,140000

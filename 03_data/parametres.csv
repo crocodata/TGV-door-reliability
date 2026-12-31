@@ -1,0 +1,6 @@
+parametre,valeur,unite,source
+cout_remplacement_prevu_moteur,514.4,EUR,"RCM, onglet Âge de remplacement"
+cout_panne_moteur,1449.4,EUR,"RCM, onglet Âge de remplacement (retard compris)"
+intervalle_visite_preventive,876,heures,2 mois de service
+heures_service_par_an,5256,heures,"14,4 h par jour x 365"
+fin_observation,2025-12-31,date,REX 2023-2025

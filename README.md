@@ -416,7 +416,8 @@ Per door and per year: one visit every 2 months costs €117; current failures c
 **Next steps**
 
 - Complete the RCM for the 60 modes requiring action.
-- Redo the Weibull study in Python (`reliability` and `lifelines` libraries) on the same data.
+- ✅ Weibull study in Python (notebook 01, `reliability` and `lifelines` libraries): it reproduces the Excel results and adds confidence intervals.
+- Predictive maintenance: compare 3 survival models (Weibull AFT, Cox, random survival forest) — in progress.
 - Build a Power BI dashboard to monitor field failures.
 
 ---
@@ -443,7 +444,10 @@ Per door and per year: one visit every 2 months costs €117; current failures c
 | `00_cadrage.md` | Scoping note: objective, standards, scope, assumptions |
 | `AMDEC_porte_REX_2023-2025.xlsx` | Functional analysis, FMECA, rating scale, field data and summary, lifetimes, parameters, fault tree |
 | `Etude_Weibull_Kaplan-Meier.xlsx` | Weibull (regression and maximum likelihood) and Kaplan-Meier for the motor, end-of-travel sensor and lock |
-| `Analyse_RBD_RCM_porte.xlsx` | Series and parallel reliability block diagrams, RCM, test interval, replacement age, cost-effectiveness |
+| `Etude_RBD_RCM_porte.xlsx` | Series and parallel reliability block diagrams, RCM, test interval, replacement age, cost-effectiveness |
+| `data-science/data/` | Input data for the Python study (CSV): lifetimes, fleet, field data, parameters, Excel reference results |
+| `data-science/notebooks/01_weibull_kaplan_meier.ipynb` | Weibull and Kaplan-Meier in Python, confidence intervals, optimal replacement age |
+| `data-science/requirements.txt` | Versions of the Python libraries used |
 | `images/door_diagram.svg` / `.png` | Door diagram |
 | `images/octopus_diagram.png` | External functional analysis (interactor diagram) |
 | `images/arbre_defaillance.png` | Fault tree (labelled in French) |

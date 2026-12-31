@@ -441,9 +441,7 @@ Par porte et par an : une visite tous les 2 mois coûte 117 € ; les pannes act
 | `AMDEC_porte_REX_2023-2025.xlsx` | Analyse fonctionnelle, AMDEC, grille de cotation, REX et synthèse, durées de vie, paramètres, arbre de défaillance |
 | `Etude_Weibull_Kaplan-Meier.xlsx` | Weibull (régression et vraisemblance) et Kaplan-Meier du moteur, du capteur de fin de course et du verrou |
 | `Etude_RBD_RCM_porte.xlsx` | Diagrammes de fiabilité série et parallèle, RCM, intervalle de test, âge de remplacement, rentabilité |
-| `data-science/data/` | Données d'entrée de l'étude Python (CSV) : durées de vie, parc, REX, paramètres, résultats Excel de référence |
-| `data-science/notebooks/01_weibull_kaplan_meier.ipynb` | Weibull et Kaplan-Meier en Python, intervalles de confiance, âge optimal de remplacement |
-| `data-science/requirements.txt` | Versions des bibliothèques Python utilisées |
+| `02_Data_science_porte_TGV/` | Étude Python : données d'entrée (CSV), notebook 01 (Weibull, Kaplan-Meier, intervalles de confiance, âge optimal de remplacement) et `requirements.txt` |
 | `images/schema_porte.svg` / `.png` | Schéma de la porte |
 | `images/diagramme_pieuvre.png` | Analyse fonctionnelle externe |
 | `images/arbre_defaillance.png` | Arbre de défaillance |

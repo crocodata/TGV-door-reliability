@@ -445,9 +445,7 @@ Per door and per year: one visit every 2 months costs €117; current failures c
 | `AMDEC_porte_REX_2023-2025.xlsx` | Functional analysis, FMECA, rating scale, field data and summary, lifetimes, parameters, fault tree |
 | `Etude_Weibull_Kaplan-Meier.xlsx` | Weibull (regression and maximum likelihood) and Kaplan-Meier for the motor, end-of-travel sensor and lock |
 | `Etude_RBD_RCM_porte.xlsx` | Series and parallel reliability block diagrams, RCM, test interval, replacement age, cost-effectiveness |
-| `data-science/data/` | Input data for the Python study (CSV): lifetimes, fleet, field data, parameters, Excel reference results |
-| `data-science/notebooks/01_weibull_kaplan_meier.ipynb` | Weibull and Kaplan-Meier in Python, confidence intervals, optimal replacement age |
-| `data-science/requirements.txt` | Versions of the Python libraries used |
+| `02_Data_science_porte_TGV/` | Python study: input data (CSV), notebook 01 (Weibull, Kaplan-Meier, confidence intervals, optimal replacement age) and `requirements.txt` |
 | `images/door_diagram.svg` / `.png` | Door diagram |
 | `images/octopus_diagram.png` | External functional analysis (interactor diagram) |
 | `images/arbre_defaillance.png` | Fault tree (labelled in French) |
